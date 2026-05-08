@@ -46,4 +46,4 @@ streamlit run app.py
 ```
 
 ## 📬 Contact
-**Alaa Jadalla** — [LinkedIn](https://linkedin.com/in/alaa-jadallah-484a4a2a8) | [GitHub](https://github.com/alaa1817)
+**Alaa Ibrahim** — [LinkedIn](https://linkedin.com/in/alaa-jadallah-484a4a2a8) | [GitHub](https://github.com/alaa1817)
